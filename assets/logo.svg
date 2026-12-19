@@ -1,0 +1,342 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1160" width="1000" height="1160" role="img" aria-labelledby="grimoireTitle grimoireDesc">
+  <title id="grimoireTitle">Vintage Cartoon Grimoire with Red Smoke Aura</title>
+  <desc id="grimoireDesc">A worn leather spellbook with a grinning skull emblem, gold fittings, a buckled strap and a red ribbon bookmark, wreathed in curling red smoke wisps that fade to fully transparent at their tips, drawn in an old-cartoon style on a transparent background.</desc>
+
+  <defs>
+    <clipPath id="coverClip">
+      <path d="M184 138 C290 130 470 128 598 140 C616 142 630 156 630 176 L630 748 C630 774 614 788 592 790 C466 798 300 790 172 780 C154 778 146 762 146 742 L146 182 C146 158 160 142 184 138 Z"/>
+    </clipPath>
+    <clipPath id="pageClip">
+      <path d="M200 176 C330 168 500 170 640 180 C656 182 666 194 666 212 L664 798 C664 818 652 830 632 832 C500 838 320 832 202 824 C186 822 180 810 180 794 L182 208 C182 190 188 178 200 176 Z"/>
+    </clipPath>
+    <clipPath id="spineClip">
+      <path d="M160 146 C138 148 122 170 122 200 L122 722 C122 752 138 776 160 778 C174 779 186 776 192 766 L192 158 C186 150 176 145 160 146 Z"/>
+    </clipPath>
+
+    <!-- ===== smoke wisps: curling tendrils around the book ===== -->
+    <path id="w1" d="M 78 800 C 40 730 100 690 68 610 C 38 545 86 500 62 425 C 48 380 74 340 54 300"/>
+    <path id="w2" d="M 96 262 C 44 214 116 156 168 192 C 204 218 172 258 140 240"/>
+    <path id="w3" d="M 392 78 C 428 26 336 8 306 54 C 284 88 322 116 352 100"/>
+    <path id="w4" d="M 690 250 C 758 200 700 126 638 162 C 602 184 624 226 662 216"/>
+    <path id="w5" d="M 742 790 C 790 705 730 660 762 585 C 792 515 744 460 766 395"/>
+    <path id="w6" d="M 156 870 C 104 900 122 962 182 950 C 220 942 208 900 178 908"/>
+    <path id="w7" d="M 392 952 C 360 1000 448 1012 470 966 C 484 936 448 920 422 940"/>
+    <path id="w8" d="M 640 872 C 700 906 680 962 622 944 C 588 932 602 894 628 902"/>
+    <path id="w9" d="M 250 96 C 218 64 270 30 302 58 C 322 76 302 100 282 90"/>
+    <path id="w10" d="M 520 74 C 556 38 606 70 584 108 C 570 132 538 116 546 96"/>
+
+    <!-- translucency: colour + alpha fading to zero at both vertical ends -->
+    <linearGradient id="smokeFade" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1020">
+      <stop offset="0%" stop-color="#ff9a78" stop-opacity="0"/>
+      <stop offset="12%" stop-color="#ff7a58" stop-opacity="0.42"/>
+      <stop offset="42%" stop-color="#e8402e" stop-opacity="0.46"/>
+      <stop offset="68%" stop-color="#cc2c1e" stop-opacity="0.36"/>
+      <stop offset="90%" stop-color="#a81a14" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#a81a14" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- lighter inner core of the smoke, catches the light -->
+    <linearGradient id="smokeFadeLight" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1020">
+      <stop offset="0%" stop-color="#ffd0b4" stop-opacity="0"/>
+      <stop offset="14%" stop-color="#ffb08f" stop-opacity="0.38"/>
+      <stop offset="44%" stop-color="#ff7a52" stop-opacity="0.34"/>
+      <stop offset="72%" stop-color="#f0502e" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#f0502e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- soft cloud puffs behind the book -->
+    <radialGradient id="smokePuff" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff6242" stop-opacity="0.38"/>
+      <stop offset="45%" stop-color="#d92a1c" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#d92a1c" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- smoke softness -->
+    <filter id="smokeBlurWide" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="18"/>
+    </filter>
+    <filter id="smokeBlurMid" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="7"/>
+    </filter>
+    <filter id="smokeBlurFine" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="1.2"/>
+    </filter>
+  </defs>
+
+  <g transform="translate(100 80)">
+    <g transform="rotate(-4 400 500)">
+
+      <!-- ============ TRANSPARENT RED SMOKE AURA (behind the book) ============ -->
+      <!-- drifting smoke clouds -->
+      <g>
+        <circle cx="70" cy="520" r="170" fill="url(#smokePuff)"/>
+        <circle cx="150" cy="250" r="140" fill="url(#smokePuff)"/>
+        <circle cx="760" cy="470" r="170" fill="url(#smokePuff)"/>
+        <circle cx="700" cy="760" r="150" fill="url(#smokePuff)"/>
+        <circle cx="330" cy="80" r="150" fill="url(#smokePuff)"/>
+        <circle cx="600" cy="120" r="130" fill="url(#smokePuff)"/>
+        <circle cx="380" cy="990" r="150" fill="url(#smokePuff)"/>
+        <circle cx="170" cy="900" r="130" fill="url(#smokePuff)"/>
+        <circle cx="680" cy="930" r="130" fill="url(#smokePuff)"/>
+      </g>
+
+      <!-- wide, soft outer smoke body -->
+      <g filter="url(#smokeBlurWide)" opacity="0.9" fill="none" stroke="url(#smokeFade)" stroke-width="68" stroke-linecap="round">
+        <use href="#w1"/><use href="#w2"/><use href="#w3"/><use href="#w4"/><use href="#w5"/>
+        <use href="#w6"/><use href="#w7"/><use href="#w8"/><use href="#w9"/><use href="#w10"/>
+      </g>
+
+      <!-- mid-density curling smoke -->
+      <g filter="url(#smokeBlurMid)" opacity="0.85" fill="none" stroke="url(#smokeFade)" stroke-width="38" stroke-linecap="round">
+        <use href="#w1"/><use href="#w2"/><use href="#w3"/><use href="#w4"/><use href="#w5"/>
+        <use href="#w6"/><use href="#w7"/><use href="#w8"/><use href="#w9"/><use href="#w10"/>
+      </g>
+
+      <!-- lighter lit core -->
+      <g filter="url(#smokeBlurMid)" opacity="0.7" fill="none" stroke="url(#smokeFadeLight)" stroke-width="15" stroke-linecap="round">
+        <use href="#w1"/><use href="#w2"/><use href="#w3"/><use href="#w4"/><use href="#w5"/>
+        <use href="#w6"/><use href="#w7"/><use href="#w8"/><use href="#w9"/><use href="#w10"/>
+      </g>
+
+      <!-- faint old-cartoon ink edge following the curls -->
+      <g filter="url(#smokeBlurFine)" opacity="0.20" fill="none" stroke="#5e0e0a" stroke-width="3" stroke-linecap="round">
+        <use href="#w1"/><use href="#w2"/><use href="#w3"/><use href="#w4"/><use href="#w5"/>
+        <use href="#w6"/><use href="#w7"/><use href="#w8"/><use href="#w9"/><use href="#w10"/>
+      </g>
+
+      <!-- ============ BOOK ============ -->
+
+      <!-- ribbon bookmark, tucked under the book -->
+      <path d="M432 790 C424 826 458 846 447 878 C440 898 444 920 458 942 L476 918 L496 938 C476 912 469 890 476 866 C484 838 464 812 472 790 Z" fill="#a8322c" stroke="#17100c" stroke-width="9" stroke-linejoin="round"/>
+      <path d="M442 810 C435 834 461 855 452 884 C447 902 451 918 461 932" fill="none" stroke="#d4574b" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+      <path d="M480 920 L486 914" fill="none" stroke="#f0c66e" stroke-width="5" stroke-linecap="round"/>
+
+      <!-- back cover -->
+      <path d="M196 158 C310 150 500 152 622 160 C658 162 682 184 682 216 L680 786 C680 818 660 840 630 842 C500 848 320 842 194 834 C170 832 160 816 160 794 L162 196 C162 172 174 160 196 158 Z" fill="#4b1c19" stroke="#17100c" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M674 240 C676 380 675 620 672 770" fill="none" stroke="#733029" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+
+      <!-- page block -->
+      <g clip-path="url(#pageClip)">
+        <rect x="176" y="164" width="494" height="672" fill="#e9d6a6"/>
+        <rect x="642" y="178" width="30" height="656" fill="#b3915a" opacity="0.35"/>
+        <rect x="182" y="806" width="488" height="30" fill="#b3915a" opacity="0.32"/>
+        <g fill="none" stroke="#b3945f" stroke-width="4" stroke-linecap="round" opacity="0.9">
+          <path d="M638 190 C634 320 641 610 637 814"/>
+          <path d="M648 194 C645 320 651 630 647 820"/>
+          <path d="M657 200 C655 340 659 620 656 826"/>
+          <path d="M208 798 C330 804 500 810 650 804"/>
+          <path d="M212 808 C340 814 500 820 648 814"/>
+          <path d="M220 818 C350 824 500 828 640 822"/>
+        </g>
+      </g>
+      <path d="M200 176 C330 168 500 170 640 180 C656 182 666 194 666 212 L664 798 C664 818 652 830 632 832 C500 838 320 832 202 824 C186 822 180 810 180 794 L182 208 C182 190 188 178 200 176 Z" fill="none" stroke="#17100c" stroke-width="8" stroke-linejoin="round"/>
+
+      <!-- front cover -->
+      <path d="M184 138 C290 130 470 128 598 140 C616 142 630 156 630 176 L630 748 C630 774 614 788 592 790 C466 798 300 790 172 780 C154 778 146 762 146 742 L146 182 C146 158 160 142 184 138 Z" fill="#7c322c"/>
+
+      <g clip-path="url(#coverClip)">
+        <!-- soft edge shading -->
+        <path d="M592 136 C612 280 616 580 600 796 L640 796 L640 136 Z" fill="#3b1514" opacity="0.20"/>
+        <path d="M140 738 C300 754 470 760 640 746 L640 800 L140 800 Z" fill="#3b1514" opacity="0.18"/>
+        <path d="M200 152 C320 142 460 142 570 148" fill="none" stroke="#b55c4d" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+
+        <!-- worn hatching along the margins -->
+        <g fill="none" stroke="#2a1412" stroke-width="3" stroke-linecap="round" opacity="0.32">
+          <path d="M604 652 L622 670"/>
+          <path d="M604 664 L618 678"/>
+          <path d="M604 676 L614 686"/>
+          <path d="M300 762 L316 778"/>
+          <path d="M310 760 L324 774"/>
+          <path d="M518 762 L534 778"/>
+          <path d="M360 150 L372 162"/>
+          <path d="M372 148 L382 158"/>
+        </g>
+
+        <!-- little scuffs -->
+        <g fill="none" stroke="#b55c4d" stroke-width="4" stroke-linecap="round" opacity="0.55">
+          <path d="M540 654 L566 662"/>
+          <path d="M236 566 L258 558"/>
+          <path d="M544 300 L560 312"/>
+        </g>
+      </g>
+
+      <path d="M184 138 C290 130 470 128 598 140 C616 142 630 156 630 176 L630 748 C630 774 614 788 592 790 C466 798 300 790 172 780 C154 778 146 762 146 742 L146 182 C146 158 160 142 184 138 Z" fill="none" stroke="#17100c" stroke-width="10" stroke-linejoin="round"/>
+
+      <!-- spine -->
+      <path d="M160 146 C138 148 122 170 122 200 L122 722 C122 752 138 776 160 778 C174 779 186 776 192 766 L192 158 C186 150 176 145 160 146 Z" fill="#5e221e"/>
+
+      <g clip-path="url(#spineClip)">
+        <!-- raised bands -->
+        <g fill="#3d1513" stroke="#17100c" stroke-width="7" stroke-linejoin="round">
+          <path d="M116 250 C140 240 174 240 198 250 L198 274 C174 264 140 264 116 274 Z"/>
+          <path d="M116 390 C140 380 174 380 198 390 L198 414 C174 404 140 404 116 414 Z"/>
+          <path d="M116 530 C140 520 174 520 198 530 L198 554 C174 544 140 544 116 554 Z"/>
+          <path d="M116 670 C140 660 174 660 198 670 L198 694 C174 684 140 684 116 694 Z"/>
+        </g>
+        <g fill="none" stroke="#d2a04a" stroke-width="4" stroke-linecap="round" opacity="0.85">
+          <path d="M123 253 C144 244 170 244 192 253"/>
+          <path d="M123 393 C144 384 170 384 192 393"/>
+          <path d="M123 533 C144 524 170 524 192 533"/>
+          <path d="M123 673 C144 664 170 664 192 673"/>
+        </g>
+
+        <!-- spine ornaments -->
+        <path d="M158 178 L165 197 L184 204 L165 211 L158 230 L151 211 L132 204 L151 197 Z" fill="#d2a04a" stroke="#17100c" stroke-width="6" stroke-linejoin="round"/>
+        <path d="M158 310 L174 332 L158 354 L142 332 Z" fill="#c8933f" stroke="#17100c" stroke-width="6" stroke-linejoin="round"/>
+        <path d="M158 322 L165 332 L158 342 L151 332 Z" fill="#7c322c"/>
+
+        <path d="M163 448 C143 454 134 478 148 490 C160 500 173 498 180 492 C166 490 157 478 161 464 C163 457 167 452 172 450 Z" fill="#d2a04a" stroke="#17100c" stroke-width="6" stroke-linejoin="round"/>
+        <circle cx="176" cy="458" r="4.5" fill="#d2a04a" stroke="#17100c" stroke-width="3"/>
+
+        <path d="M158 588 L176 612 L158 636 L140 612 Z" fill="#c8933f" stroke="#17100c" stroke-width="6" stroke-linejoin="round"/>
+        <path d="M158 599 L167 612 L158 625 L149 612 Z" fill="#7c322c"/>
+
+        <path d="M158 714 L164 730 L180 736 L164 742 L158 758 L152 742 L136 736 L152 730 Z" fill="#d2a04a" stroke="#17100c" stroke-width="6" stroke-linejoin="round"/>
+      </g>
+
+      <path d="M160 146 C138 148 122 170 122 200 L122 722 C122 752 138 776 160 778 C174 779 186 776 192 766 L192 158 C186 150 176 145 160 146 Z" fill="none" stroke="#17100c" stroke-width="10" stroke-linejoin="round"/>
+
+      <!-- gold border -->
+      <rect x="209" y="176" width="392" height="580" rx="24" fill="none" stroke="#2a110f" stroke-width="6" opacity="0.55"/>
+      <rect x="206" y="172" width="392" height="580" rx="24" fill="none" stroke="#d2a04a" stroke-width="6"/>
+      <rect x="216" y="182" width="372" height="560" rx="18" fill="none" stroke="#d2a04a" stroke-width="2.5" opacity="0.85"/>
+
+      <!-- corner studs -->
+      <g fill="#d2a04a" stroke="#17100c" stroke-width="5">
+        <circle cx="236" cy="202" r="9"/>
+        <circle cx="568" cy="202" r="9"/>
+        <circle cx="236" cy="722" r="9"/>
+        <circle cx="568" cy="722" r="9"/>
+      </g>
+      <g fill="#17100c">
+        <circle cx="236" cy="202" r="3"/>
+        <circle cx="568" cy="202" r="3"/>
+        <circle cx="236" cy="722" r="3"/>
+        <circle cx="568" cy="722" r="3"/>
+      </g>
+
+      <!-- border diamonds -->
+      <g fill="#d2a04a" stroke="#17100c" stroke-width="5" stroke-linejoin="round">
+        <path d="M402 158 L414 172 L402 186 L390 172 Z"/>
+        <path d="M402 738 L414 752 L402 766 L390 752 Z"/>
+      </g>
+
+      <!-- gold corner protectors -->
+      <g fill="#d2a04a" stroke="#17100c" stroke-width="8" stroke-linejoin="round">
+        <path d="M578 140 C598 138 616 140 628 153 C632 158 632 166 632 178 L632 202 C608 188 589 166 578 140 Z"/>
+        <path d="M578 788 C598 790 616 788 628 775 C632 770 632 762 632 750 L632 726 C608 740 589 762 578 788 Z"/>
+      </g>
+      <g fill="#f2cc77" stroke="#17100c" stroke-width="3">
+        <circle cx="610" cy="160" r="4.5"/>
+        <circle cx="620" cy="180" r="4.5"/>
+        <circle cx="610" cy="768" r="4.5"/>
+        <circle cx="620" cy="748" r="4.5"/>
+      </g>
+
+      <!-- medallion -->
+      <circle cx="402" cy="406" r="126" fill="#d2a04a" stroke="#17100c" stroke-width="10"/>
+      <circle cx="402" cy="406" r="108" fill="#2a1513" stroke="#17100c" stroke-width="8"/>
+      <path d="M291 366 A118 118 0 0 1 362 295" fill="none" stroke="#f1c76f" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+
+      <!-- ring rivets -->
+      <g fill="#f7d98c" stroke="#17100c" stroke-width="3.5">
+        <circle cx="402" cy="293" r="4.5"/>
+        <circle cx="402" cy="520" r="4.5"/>
+        <circle cx="485.5" cy="323.5" r="4.5"/>
+        <circle cx="318.5" cy="323.5" r="4.5"/>
+        <circle cx="485.5" cy="488.5" r="4.5"/>
+        <circle cx="318.5" cy="488.5" r="4.5"/>
+      </g>
+
+      <!-- skull -->
+      <path d="M402 306 C350 306 316 340 316 386 C316 414 326 434 342 446 L348 470 C350 486 364 498 384 498 L420 498 C440 498 454 486 456 470 L462 446 C478 434 488 414 488 386 C488 340 454 306 402 306 Z" fill="#f0e1b6" stroke="#17100c" stroke-width="9" stroke-linejoin="round"/>
+
+      <path d="M334 372 C344 344 366 324 392 318" fill="none" stroke="#fbf3d8" stroke-width="8" stroke-linecap="round" opacity="0.75"/>
+      <path d="M358 330 L368 340 L364 348" fill="none" stroke="#17100c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M452 330 L444 340 L449 348" fill="none" stroke="#17100c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- eye sockets -->
+      <ellipse cx="364" cy="392" rx="34" ry="36" fill="#17100c"/>
+      <ellipse cx="440" cy="392" rx="34" ry="36" fill="#17100c"/>
+
+      <!-- pie-cut eyeballs -->
+      <circle cx="367" cy="395" r="19" fill="#fbf4df" stroke="#17100c" stroke-width="6"/>
+      <path d="M367 395 L373.5 377.1 A19 19 0 0 1 385.4 390.1 Z" fill="#17100c"/>
+      <circle cx="371" cy="401" r="6" fill="#17100c"/>
+      <circle cx="369" cy="399" r="2.2" fill="#fbf4df"/>
+
+      <circle cx="437" cy="395" r="19" fill="#fbf4df" stroke="#17100c" stroke-width="6"/>
+      <path d="M437 395 L430.5 377.1 A19 19 0 0 0 418.6 390.1 Z" fill="#17100c"/>
+      <circle cx="432" cy="401" r="6" fill="#17100c"/>
+      <circle cx="430" cy="399" r="2.2" fill="#fbf4df"/>
+
+      <!-- cheeky brows -->
+      <path d="M330 359 C346 346 364 348 381 356" fill="none" stroke="#17100c" stroke-width="7" stroke-linecap="round"/>
+      <path d="M423 356 C440 348 458 346 474 361" fill="none" stroke="#17100c" stroke-width="7" stroke-linecap="round"/>
+
+      <!-- nose cavity -->
+      <path d="M402 430 C396 438 388 442 389 448 C390 454 398 454 402 447 C406 454 414 454 415 448 C416 442 408 438 402 430 Z" fill="#17100c"/>
+
+      <!-- toothy grin -->
+      <rect x="356" y="458" width="92" height="37" rx="15" fill="#17100c"/>
+      <g fill="#f0e1b6" stroke="#17100c" stroke-width="5">
+        <rect x="360" y="459" width="19" height="17" rx="4"/>
+        <rect x="381" y="459" width="19" height="17" rx="4"/>
+        <rect x="402" y="459" width="19" height="17" rx="4"/>
+        <rect x="423" y="459" width="19" height="17" rx="4"/>
+        <rect x="370" y="476" width="21" height="13" rx="4"/>
+        <rect x="394" y="476" width="21" height="13" rx="4"/>
+        <rect x="418" y="476" width="21" height="13" rx="4"/>
+      </g>
+
+      <!-- title banner -->
+      <g stroke="#17100c" stroke-width="7" stroke-linejoin="round">
+        <path d="M262 574 L230 588 L244 604 L226 622 L262 620 Z" fill="#a8752e"/>
+        <path d="M542 574 L574 588 L560 604 L578 622 L542 620 Z" fill="#a8752e"/>
+      </g>
+      <path d="M262 574 Q402 560 542 574 L542 620 Q402 606 262 620 Z" fill="#d2a04a" stroke="#17100c" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M270 578 Q402 565 534 578" fill="none" stroke="#f2cc77" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+
+      <text x="402" y="602" text-anchor="middle" font-family="'Cooper Black', 'Bookman Old Style', Georgia, serif" font-size="30" font-weight="900" letter-spacing="4" fill="#17100c">GRIMOIRE</text>
+
+      <!-- little stars under the banner -->
+      <g fill="#d2a04a" stroke="#17100c" stroke-width="5" stroke-linejoin="round">
+        <path d="M402 668 L406 684 L422 688 L406 692 L402 708 L398 692 L382 688 L398 684 Z"/>
+        <path d="M344 672 L347 679 L354 682 L347 685 L344 692 L341 685 L334 682 L341 679 Z"/>
+        <path d="M460 672 L463 679 L470 682 L463 685 L460 692 L457 685 L450 682 L457 679 Z"/>
+      </g>
+
+      <!-- leather strap and buckle -->
+      <path d="M592 414 C634 404 678 408 702 422 L702 474 C676 488 638 486 592 477 Z" fill="#5b231f" stroke="#17100c" stroke-width="9" stroke-linejoin="round"/>
+      <g fill="none" stroke="#e3bf7b" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="5 9" opacity="0.85">
+        <path d="M606 422 C640 415 674 418 694 428"/>
+        <path d="M606 469 C638 475 674 474 694 463"/>
+      </g>
+
+      <rect x="630" y="409" width="48" height="72" rx="11" fill="#d2a04a" stroke="#17100c" stroke-width="8"/>
+      <rect x="641" y="421" width="26" height="48" rx="6" fill="#3b1714" stroke="#17100c" stroke-width="6"/>
+      <path d="M632 445 L656 445" fill="none" stroke="#17100c" stroke-width="8" stroke-linecap="round"/>
+      <path d="M635 442 L651 442" fill="none" stroke="#f2cc77" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="658" cy="445" r="6" fill="#3f7f79" stroke="#17100c" stroke-width="4"/>
+      <circle cx="656.5" cy="443.5" r="1.8" fill="#e8f4ec"/>
+      <path d="M635 416 Q639 413 646 413" fill="none" stroke="#f2cc77" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+
+      <!-- ============ EMBER SPARKS IN THE CORNERS ============ -->
+      <g fill="#e2412a" stroke="#17100c" stroke-width="5" stroke-linejoin="round">
+        <path d="M838 106 L842 114 L850 118 L842 122 L838 130 L834 122 L826 118 L834 114 Z"/>
+        <path d="M-38 107 L-34.5 114 L-27 117.5 L-34.5 121 L-38 128 L-41.5 121 L-49 117.5 L-41.5 114 Z"/>
+        <path d="M-38 871 L-34.5 878 L-27 881.5 L-34.5 885 L-38 892 L-41.5 885 L-49 881.5 L-41.5 878 Z"/>
+        <path d="M838 870 L842 878 L850 882 L842 886 L838 894 L834 886 L826 882 L834 878 Z"/>
+      </g>
+      <g fill="#f2cc77" stroke="#17100c" stroke-width="3">
+        <circle cx="858" cy="170" r="4"/>
+        <circle cx="858" cy="830" r="4"/>
+        <circle cx="-20" cy="160" r="4"/>
+        <circle cx="-20" cy="840" r="4"/>
+        <circle cx="860" cy="500" r="3.5"/>
+        <circle cx="-22" cy="505" r="3.5"/>
+      </g>
+
+    </g>
+  </g>
+</svg>
