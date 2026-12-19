@@ -10,7 +10,7 @@ Github: [vanhauser-thc/thc-hydra](https://github.com/vanhauser-thc/thc-hydra/)
 
 ---
 
-### Usage
+## Usage
 
 To use Hydra, you need to provide the necessary authentication parameters for the target service or protocol.
 
@@ -18,7 +18,7 @@ To use Hydra, you need to provide the necessary authentication parameters for th
 hydra [options] <target> <service> [params]
 ```
 
-#### FTP
+### MD2
 
 ```sh
 hydra -l username -P /path/to/passwords.txt ftp://<target>
@@ -26,7 +26,7 @@ hydra -l username -P /path/to/passwords.txt ftp://<target>
 
 This command tries to brute-force the FTP server at `<target>` with the usernames and passwords specified in the file `/path/to/passwords.txt`.
 
-#### SSh
+### MD4
 
 ```sh
 hydra -l username -P /path/to/passwords.txt ssh://<target>
@@ -34,7 +34,7 @@ hydra -l username -P /path/to/passwords.txt ssh://<target>
 
 This command tries to brute-force the SSH server at `<target>` with the usernames and passwords specified in the file `/path/to/passwords.txt`.
 
-#### HTTP
+### HTTP
 
 ```sh
 hydra -l admin -P /path/to/passwords.txt <target> http-post-form "/login.php:username=admin&password=^PASS^:Invalid Password!"
